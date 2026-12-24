@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://ha7wtp2pd12m" path="res://scene/saw.tscn" id="5_wqpoj"]
 [ext_resource type="PackedScene" uid="uid://fs4cxnoqeyk3" path="res://scene/spikes.tscn" id="6_c6u5h"]
 [ext_resource type="PackedScene" uid="uid://6qua4g20ak7g" path="res://scene/apple.tscn" id="6_ou72m"]
+[ext_resource type="PackedScene" uid="uid://bjw0artkeo64c" path="res://scene/hidden_spikes.tscn" id="7_j04vv"]
 [ext_resource type="Texture2D" uid="uid://dsln3h03aew8o" path="res://assets/flag/Checkpoint (Flag Idle)(64x64).png" id="8_htqai"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p3y32"]
@@ -292,11 +293,14 @@ position = Vector2(361, 647)
 [node name="spikes3" parent="enemies" unique_id=635712817 instance=ExtResource("6_c6u5h")]
 position = Vector2(408, 647)
 
+[node name="spikes5" parent="enemies" unique_id=900928787 instance=ExtResource("7_j04vv")]
+position = Vector2(819, 316)
+
 [node name="Apples" type="Node2D" parent="." unique_id=1227899718]
 position = Vector2(-41, 69)
 
 [node name="apple" parent="Apples" unique_id=1531826041 instance=ExtResource("6_ou72m")]
-position = Vector2(850, 246)
+position = Vector2(839, 212)
 
 [node name="apple2" parent="Apples" unique_id=250174065 instance=ExtResource("6_ou72m")]
 position = Vector2(547, 147)
@@ -309,7 +313,7 @@ position = Vector2(1216, 485)
 
 [node name="flag" type="AnimatedSprite2D" parent="." unique_id=441161367]
 texture_filter = 1
-position = Vector2(114, 78)
+position = Vector2(86, 81)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_rblsv")
 autoplay = "default"

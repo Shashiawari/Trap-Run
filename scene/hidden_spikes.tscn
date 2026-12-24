@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bjw0artkeo64c"]
+
+[ext_resource type="Script" uid="uid://dv77rj2oakdqn" path="res://scripts/hidden_spikes.gd" id="1_ys0on"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f8845"]
+load_path = "res://.godot/imported/Idle.png-28fe14dc0141e1d8f2f7fb2198a08d29.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_te38f"]
+size = Vector2(45, 25)
+
+[node name="spikes" type="Area2D" unique_id=1683411183]
+script = ExtResource("1_ys0on")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1528093135]
+scale = Vector2(3, 3)
+texture = SubResource("CompressedTexture2D_f8845")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1283240086]
+position = Vector2(-1.5, 11.5)
+shape = SubResource("RectangleShape2D_te38f")

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://sqb3m0y70le3"]
+
+[ext_resource type="Texture2D" uid="uid://b6ff1hxa8fmg" path="res://assets/tilemap/Terrain (16x16).png" id="1_w0ylf"]
+[ext_resource type="Script" uid="uid://d00c3rjhwbdbf" path="res://scripts/vanish.gd" id="2_meiub"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r4egy"]
+size = Vector2(46, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_222j7"]
+size = Vector2(19.5, 2.5)
+
+[node name="movingplt" type="Node2D" unique_id=929288415]
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=1287108173]
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=1326990139]
+texture_filter = 1
+texture = ExtResource("1_w0ylf")
+region_enabled = true
+region_rect = Rect2(96.892395, 129.19446, 46.277267, 18.268387)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=536656457]
+shape = SubResource("RectangleShape2D_r4egy")
+
+[node name="Area2D" type="Area2D" parent="AnimatableBody2D" unique_id=1880999368]
+position = Vector2(0, -10)
+script = ExtResource("2_meiub")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="AnimatableBody2D/Area2D" unique_id=1490595378]
+position = Vector2(0, -0.25)
+shape = SubResource("RectangleShape2D_222j7")
